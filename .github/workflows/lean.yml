@@ -5,11 +5,11 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     strategy:
       fail-fast: false
       matrix:
-        problem: [erdos-206, erdos-332]
+        problem: [erdos-206, erdos-332, erdos-432]
     defaults:
       run:
         working-directory: problems/${{ matrix.problem }}
@@ -31,4 +31,7 @@ jobs:
           lake env lean --run Replay.lean
       - name: Check 332 and replay
         if: matrix.problem == 'erdos-332'
+        run: bash scripts/check.sh
+      - name: Check 432 and replay
+        if: matrix.problem == 'erdos-432'
         run: bash scripts/check.sh

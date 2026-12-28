@@ -1,0 +1,67 @@
+Local verification, 28 December 2026
+The exact released source was checked in two ways. No hosted CI run is claimed.
+The temporary local manifest used in the second run is omitted from the archive.
+The Lake warnings in the second log refer to Mathlib being supplied from local
+storage in place of a remote Git checkout of v4.19.0. The command exited zero.
+
+SHA-256 of Erdos432Balance.lean
+b751733339edfc438c1ff097a2a6d3042bddabd0472b33490912b552778bde85
+
+1. Direct invocation of Lean with Mathlib on the import path
+'Erdos432.Fourier.replace_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Fourier.freeze_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Fourier.prime_occurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Fourier.spectator_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Fourier.signed_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Fourier.half_coset_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Fourier.independent_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Large.full_large_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Large.sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Large.force_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Large.power_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Leak.uniform_truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Leak.tests_truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Large.mirrors_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Large.reflected_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Large.energy_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Large.truncation_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Lower.divisor_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Lower.l1_of_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Split.quadratic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Popular.log_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Large.front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Large.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay passed for Erdos432Balance (1579 module declarations).
+All checks passed.
+
+2. bash scripts/check.sh on a clean source copy with local Lake dependencies
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+'Erdos432.Fourier.replace_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Fourier.freeze_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Fourier.prime_occurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Fourier.spectator_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Fourier.signed_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Fourier.half_coset_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Fourier.independent_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Large.full_large_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Large.sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Large.force_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Large.power_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Leak.uniform_truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Leak.tests_truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Large.mirrors_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Large.reflected_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Large.energy_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Large.truncation_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Lower.divisor_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Lower.l1_of_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Split.quadratic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Popular.log_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Large.front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos432.Large.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Kernel replay passed for Erdos432Balance (1579 module declarations).
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+SUCCESS
