@@ -1,0 +1,10 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+mathlib4 v4.19.0
+a7131e316f674bccd0b3e616ae0382006c0366b6d7d67d9bfb75ee396f00b7bc  PrescribedFailures.lean
+'Egyptian.prescribed_failures' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Egyptian.prescribed_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Egyptian.injective_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Egyptian.not_eventually_greedy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Egyptian.first_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit status 0
+Kernel replay passed for PrescribedFailures (162 module declarations).

@@ -1,0 +1,14 @@
+name: Lean verification
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build: false
+      - run: lake update
+      - run: lake exe cache get
+      - run: lake env lean -DwarningAsError=true -o PrescribedFailures.olean PrescribedFailures.lean
+      - run: lake env lean --run Replay.lean
