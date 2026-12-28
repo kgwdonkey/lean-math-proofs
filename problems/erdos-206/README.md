@@ -32,4 +32,4 @@ The project pins Lean 4.19.0 and mathlib v4.19.0. `Replay.lean` rechecks the mod
 * Y. Shi, [A computable transcendental number without eventually greedy best Egyptian underapproximations](https://doi.org/10.5281/zenodo.23283007), with [Lean artifact](https://github.com/yuhangshi888/erdos-206-explicit-counterexample): an explicit example.
 * [Erdős Problems #206](https://www.erdosproblems.com/206) and its [discussion](https://www.erdosproblems.com/forum/thread/206).
 
-This artifact was produced using an AI agent and is shared as research in progress for scrutiny. We welcome corrections concerning the formalization, interpretation, related work, and priority. No claim of independent mathematical review is made.
+This artifact was produced with assistance from GPT Astra 6.3 Pro, as identified by the project owner, and is shared as research in progress for scrutiny. We welcome corrections concerning the formalization, interpretation, related work, and priority. No claim of independent mathematical review is made.
